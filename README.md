@@ -55,4 +55,4 @@ server 以 `index.csv` 为准，`skills/` 只用于补充本地正文，不扫�
 
 ## 当前状态
 
-21 项技能通过 `source` 引用上游 clone 或兄弟项目的正文（只登记不复制）；`repo-slim`（package=repo-manage）与 `grill-with-wing`（package=commons）是本地实体，由公地迁入、公地原位置留软链。上游 `grilling` / `grill-me` 作为对照已登记。`reference/skills-base` 仅作格式参考。
+21 项技能通过 `source` 引用上游 clone 或兄弟项目的正文（只登记不复制）；本地实体有 `grill-with-wing`（package=commons）、`writing-mermaid`（package=doc-authoring）、`skills-hub`（package=skills-manage）与 `repo-struct`（package=repo-manage）。`repo-slim` 的全文位于 `skills/repo-struct/references/repo-slim.md`，作为分册按需读取，不在 `index.csv` 单独登记。上游 `grilling` / `grill-me` 作为对照已登记。`reference/skills-base` 仅作格式参考。

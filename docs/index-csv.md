@@ -66,4 +66,4 @@ review-pr,./reference/gitee-agent-skills/mcp-gitee-skills/skills,https://gitee.c
 ... 其余 13 个 gitee 技能同此格式，name 不带 gitee- 前缀 ...
 ```
 
-21 项的 `source` 指向 `reference/` 下上游 clone 或兄弟项目，为 `registered-external`；本地实体有 `repo-slim`（package=repo-manage）与 `grill-with-wing`（package=commons），均由公地迁入、公地留软链。`grill-with-wing` 是本地 `grill-with-me` 改名版，保留中文触发词与 AskUserQuestion 改编；上游 `grilling` / `grill-me` 作为对照登记。gitee 技能的 `name` 去掉了原 `gitee-` 前缀。
+21 项的 `source` 指向 `reference/` 下上游 clone 或兄弟项目，为 `registered-external`；本地实体有 `grill-with-wing`（package=commons）、`writing-mermaid`（package=doc-authoring）、`skills-hub`（package=skills-manage）与 `repo-struct`（package=repo-manage）。`repo-slim` 的全文位于 `skills/repo-struct/references/repo-slim.md`，作为分册按需读取，不在 `index.csv` 登记。`grill-with-wing` 是本地 `grill-with-me` 改名版，保留中文触发词与 AskUserQuestion 改编；上游 `grilling` / `grill-me` 作为对照登记。gitee 技能的 `name` 去掉了原 `gitee-` 前缀。
