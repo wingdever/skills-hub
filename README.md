@@ -51,8 +51,8 @@ server 以 `index.csv` 为准，`skills/` 只用于补充本地正文，不扫�
 
 - 本仓库是技能真值源；`~/.agents/skills` 用软链指向技能目录。
 - agent 的 `user/skills.json` 记录 `source` / `installed` / `path` / `version`，作为管理视图，不参与加载决策；同名技能本地优先。
-- 生态定位见 agent 仓库的 `docs/path/ecosystem.md`。
+- 生态定位见 agent-specs 的 `ECOSYSTEM.md`。
 
 ## 当前状态
 
-21 项技能通过 `source` 引用上游 clone 或兄弟项目的正文（只登记不复制）；本地实体有 `grill-with-wing`（package=commons）、`writing-mermaid`（package=doc-authoring）、`skills-hub`（package=skills-manage）与 `repo-struct`（package=repo-manage）。`repo-slim` 的全文位于 `skills/repo-struct/references/repo-slim.md`，作为分册按需读取，不在 `index.csv` 单独登记。上游 `grilling` / `grill-me` 作为对照已登记。`reference/skills-base` 仅作格式参考。
+21 项技能通过 `source` 引用上游 clone 或兄弟项目的正文（只登记不复制）；本地实体有 `grill-with-wing`（package=commons）、`ecosystem-talk`（package=commons）、`writing-mermaid`（package=doc-authoring）、`skills-hub`（package=skills-manage）与 `repo-struct`（package=repo-manage）。`repo-slim` 的全文位于 `skills/repo-struct/references/repo-slim.md`，作为分册按需读取，不在 `index.csv` 单独登记。上游 `grilling` / `grill-me` 作为对照已登记。`reference/skills-base` 仅作格式参考。

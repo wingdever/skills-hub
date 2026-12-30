@@ -21,6 +21,7 @@ codebase-design,./reference/mattpocock-skills/skills/engineering,https://github.
 grill-with-wing,./skills,,commons,,,
 writing-mermaid,./skills,,doc-authoring,0.1.0,docs|mermaid|diagram,
 docs-writing,./skills,,doc-authoring,0.1.0,docs|writing,
+ecosystem-talk,./skills,,commons,0.1.0,ecosystem|discussion,
 grilling,./reference/mattpocock-skills/skills/productivity,https://github.com/mattpocock/skills,vibe-coding,,vibe-coding,
 grill-me,./reference/mattpocock-skills/skills/productivity,https://github.com/mattpocock/skills,vibe-coding,,vibe-coding,
 skills-hub,./skills,,skills-manage,0.1.0,skills|meta,
